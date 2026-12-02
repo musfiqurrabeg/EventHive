@@ -1,0 +1,53 @@
+# Dependencies (re-created by `npm install`)
+node_modules/
+
+# Secrets - NEVER commit these (only .env.example is tracked)
+.env
+.env.*
+!.env.example
+
+# Build output
+# NOTE: dist/server.js is intentionally TRACKED. vercel.json points Vercel at
+# dist/server.js, and a Git-based deploy needs the file to exist in the repo.
+# Run `npm run build` and commit dist/ before pushing a deploy. Source maps
+# are not needed in production, so they stay ignored.
+dist/*.map
+*.tsbuildinfo
+
+# Vercel (created by `vercel` / `vercel link` / `vercel env pull`)
+.vercel/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime / test / cache output
+coverage/
+.nyc_output/
+.cache/
+.eslintcache
+tmp/
+temp/
+
+# Package-manager leftovers (this project uses npm)
+yarn.lock
+pnpm-lock.yaml
+.npm/
+.yarn/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude Code local settings
+.claude/settings.local.json
