@@ -6,7 +6,7 @@ A REST API for an event and ticket booking platform. Organizers publish events w
 
 | | |
 | :-- | :-- |
-| **Live API** | `<ADD YOUR RENDER URL HERE>` |
+| **Live API** | [`Vercel Link`](https://eventhive-silk.vercel.app/) |
 | **GitHub repository** | [musfiqurrabeg/EventHive](https://github.com/musfiqurrabeg/EventHive.git) |
 | **Interview video** | [Drive Link](https://drive.google.com/drive/folders/1eNXC0AThdY4uj4FWGv4UxhwhMaCdTCQA?usp=sharing) |
 
