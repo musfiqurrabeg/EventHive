@@ -6,12 +6,8 @@ node_modules/
 .env.*
 !.env.example
 
-# Build output
-# NOTE: dist/server.js is intentionally TRACKED. vercel.json points Vercel at
-# dist/server.js, and a Git-based deploy needs the file to exist in the repo.
-# Run `npm run build` and commit dist/ before pushing a deploy. Source maps
-# are not needed in production, so they stay ignored.
-dist/*.map
+# Build output (re-created by `npm run build`; Vercel compiles src/ itself)
+dist/
 *.tsbuildinfo
 
 # Vercel (created by `vercel` / `vercel link` / `vercel env pull`)

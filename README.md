@@ -587,13 +587,7 @@ Errors: `400` invalid id or event already passed · `401` · `403` booking belon
 Hosted on **Vercel** (serverless function) with a **Neon** PostgreSQL database.
 
 1. Create a Neon project and copy its connection string.
-2. Build the bundle and commit it. `vercel.json` serves `dist/server.js`, so that file must be in the repository:
-
-   ```bash
-   npm run build
-   git add dist && git commit -m "Update build"
-   ```
-
+2. Nothing to build by hand: `vercel.json` points Vercel at `src/server.ts` and Vercel compiles it. (`npm run build` is only for running the compiled server with `npm start`.)
 3. Deploy, either way:
    - **CLI:** `npm i -g vercel`, then `vercel login`, then `vercel --prod`.
    - **Dashboard:** import the GitHub repository at vercel.com/new.
